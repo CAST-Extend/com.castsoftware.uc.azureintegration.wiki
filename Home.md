@@ -113,6 +113,11 @@ This extension requires a following steps -
 
 ![I4](https://user-images.githubusercontent.com/29142794/91036638-53a93d00-e625-11ea-9bf0-b241b90b6445.JPG)
 
+
+
+### Task Steps
+![img1](https://user-images.githubusercontent.com/29142794/91036601-42603080-e625-11ea-8a4d-ee766169adad.JPG)
+
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
 The output will be shown in AIP Console -> Details Page under reports section or "Execute" tab of CMS in "Reports and Logs" section with a link to open the report directly along with the path information.
