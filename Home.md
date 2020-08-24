@@ -41,9 +41,28 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and i
 * Required Azure devops server and cloud
 * Minimum of AIP core version 8.3.22
 * Minimum of AIP Console  version 1.17
+* Latest Version of .Net Framework to be installed in the server
 * Required at-least one re-scan
 * At least, one snapshot should have been run on the application for the task to run successfully
 * The application’s Engineering Dashboard should be deployed either as a standalone application in a tomcat server or, as an integrated dashboard on the AIP Console
+
+## Create Custom Columns in Azure:
+* Create the custom column "CastID" (Data Type : Number)in the Azure Devops Project
+* Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custome fields in Azure
+
+## Create Personal Access token in Azure: 
+* Create the Personal Access token with full permissions at the organisation level, Copy the token and use it while setting the Personal Access Token for the Bug Tracking task.
+* refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page    
+
+## Create Folder in Server :
+* Create the logs folder (If not available) in the Root Folder where Bug Tracker Tool is installed.
+
+## Post Installation steps:
+Enter the Values for following input boxes
+* AZURE REST API URL
+* Azure Organisation Name           
+* Azure Project Name
+* Personal Access Token (Value generated in the 3rd step of Pre-Requisites)
 
 ## Configuration
 * Azure Pipeline variables need to be set as per the image file.
