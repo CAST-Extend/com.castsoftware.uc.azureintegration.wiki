@@ -66,6 +66,10 @@ Enter the Values for following input boxes
 
 ## Configuration
 * Azure Pipeline variables need to be set as per the image file.
+
+ ![Api](https://user-images.githubusercontent.com/29142794/91040873-9b7f9280-e62c-11ea-9f2e-ea928e788e9f.JPG)
+
+
  ![Config1](https://user-images.githubusercontent.com/29142794/91032910-3e7ddf80-e620-11ea-8610-882349a32365.JPG)
 
  ![Config2](https://user-images.githubusercontent.com/29142794/91033152-8bfa4c80-e620-11ea-9c89-c7644f077370.JPG)
