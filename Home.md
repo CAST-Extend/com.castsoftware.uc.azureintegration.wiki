@@ -48,12 +48,13 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and i
 
 ## Configuration
 * Azure Pipeline variables need to be set as per the image file.
-
-
-Image
+* https://user-images.githubusercontent.com/29142794/91032910-3e7ddf80-e620-11ea-8610-882349a32365.JPG
+* https://user-images.githubusercontent.com/29142794/91033152-8bfa4c80-e620-11ea-9c89-c7644f077370.JPG
 
 ## Task Level configuration
-* 
+* https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG
+* Task configuration order
+ - https://user-images.githubusercontent.com/29142794/91033748-85b8a000-e621-11ea-931f-684294c70ac2.JPG
 
 ## Setting the Gating Criteria
 1. Health Measure 
@@ -66,11 +67,11 @@ The task will check if there are any violations for any of these metric id's on 
   * Getting the metric id’s 
 Navigate through the Engineering Dashboard as below –
 Home page -> Risk Model -> Total Quality Index -> All Rules and click the download link.
-
+   - https://user-images.githubusercontent.com/29142794/91033844-aa147c80-e621-11ea-8e2f-e1e66366ad27.JPG
 
   * Open the downloaded excel and identify the Metric Id against the Metric Name/ Quality Rule to be set in the gating criteria. Get all the metric id’s needed. 
 
-
+  - https://user-images.githubusercontent.com/29142794/91033893-bdbfe300-e621-11ea-8e47-c39c7bc8c6c5.JPG
 
 <a name="Operation"></a>
 ## Operation instructions
