@@ -120,24 +120,9 @@ The output will be shown in AIP Console -> Details Page under reports section or
 <a name="expect"></a>
 ## What results can you expect?
 
-This extension executes queries against the three schemas used to analyze an application. It delivers the results in an Excel document.<br/>
-The ResultsSummary tab provides the following information:
 
 
-* The application name;
 
-* The list of the checks done;
-* The global status of the analysis validation.
-** The following information is available for each check:
-
-* A short description of the check (audit checks);
-* The conditions to be fulfilled to pass the check (Threshold);
-
-
-The report provides the following check information:
-
-* Dead Code delta for latest 2 snapshots (in %): Provides the delta (in percentage) of dead code between two latest snapshots. The check  passes if delta is less than 5% else  it fails. The global status is green if this value is less than 5%, amber if it is equal to or greater than 5% and lower than 15%, and red if it is equal to or greater than 15%.
-* TQI Variation (in %): Provides the variation (in percentage) of TQI (Total Quality Index) between two latest snapshots. The check  passes if delta is in between +-5% else  it fails. The global status is green if this value is less than 5%, amber if it is equal to or greater than 5% and lower than 10%, and red if it is equal to or greater than 10%.
 
 <a name="KnownIssues"></a>
 ## Known issues
