@@ -16,10 +16,14 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 ## **Introduction**
 
 Today, customers who use the Azure DevOps services do not have any way to integrate CAST AIP in their CI/CD. This is CAST’s attempt at providing them a solution to integrate AIP in their devops cycle.  
+                                                                                                                                                      The Azure tasks for CAST work with AIP Console API's, REST API's and Azure REST API's
 
 <a name="Console"></a>
-## AIP Console compatibility
-This extension has been tested with AIP Console 1.17.x and above, and AIP 8.3.22 and above.    
+## Compatibility with CAST Components
+This extension is compatible with 
+1. AIP Console 1.17.x and above, 
+2. AIP 8.3.22, 
+3. REST API that comes with Dashboard Packages 1.18 and above.    
 
 
 <a name="SupportedDBMS"></a>
