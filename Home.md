@@ -57,9 +57,14 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and i
 
 **3. Installation of the Azure Tasks**
 
-The .VSIX file from the downloaded extension should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud
+The .VSIX file from the downloaded extension should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud.
 
-Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear.                                                       Add the below three tasks in the order as specified below                                                                                                                                                        * CAST AIP Console Automation Task                                                                                                                      * CAST AIP Quality Gate Task                                                                                                                           * CAST Bug Automation Tool
+Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear when you search using "Cast".                                                       
+
+Add the below three tasks in the order as specified below 
+* CAST AIP Console Automation Task
+* CAST Bug Automation Tool
+* CAST AIP Quality Gate Task 
 
 ## Adding the Tasks to Azure pipeline
 
