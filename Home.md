@@ -92,34 +92,36 @@ Add the tasks into the Azure pipeline in the **same **order as specified below
 
 **4. Configuration**
 
-**4.1 API Key Generation**
+**4.1 Setting up the Cast Environment Path**
+
+**4.2 API Key Generation**
 
 ![ApiGenerate]( https://user-images.githubusercontent.com/29142794/91041280-5e67d000-e62d-11ea-97fb-6f408fbf0e37.JPG)
 
-**4.2 Personal Access Token Generation**
+**4.3 Personal Access Token Generation**
 
 * Create the Personal Access token with full permissions at the organisation level, Copy the token and use it while setting the Personal Access Token for the Bug Tracking task.
 * refer link to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
 
-**4.3 Custom Columns Creation in Azure Projects**
+**4.4 Custom Columns Creation in Azure Projects**
 
 * Create the custom column "CastID" (Data Type : Number)in the Azure Devops Project
 * Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project
  for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custom fields in Azure
 
-**4.4 Pipeline Variable Setup**
+**4.5 Pipeline Variable Setup**
 
 * After adding the tasks, all the below pipeline variables need to be created under the 'Variables' tab of the Azure pipelines
 
 ![Config2](https://user-images.githubusercontent.com/29142794/91033152-8bfa4c80-e620-11ea-9c89-c7644f077370.JPG)
  
-**4.5 Configuration for CAST AIP Console appCreation Task**
+**4.6 Configuration for CAST AIP Console appCreation Task**
 
-**4.6 Configuration for CAST AIP Console Automation Task**
+**4.7 Configuration for CAST AIP Console Automation Task**
 
-**4.7 Configuration for CAST AIP Quality Gate Task**
+**4.8 Configuration for CAST AIP Quality Gate Task**
 
-**4.8 Configuration for CAST AIP Bug Automation Task**
+**4.9 Configuration for CAST AIP Bug Automation Task**
 
 
 
