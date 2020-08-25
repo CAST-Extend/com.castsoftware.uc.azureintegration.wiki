@@ -113,14 +113,13 @@ Add the tasks into the Azure pipeline in the **same **order as specified below
 
 ![Config2](https://user-images.githubusercontent.com/29142794/91033152-8bfa4c80-e620-11ea-9c89-c7644f077370.JPG)
  
-4.1 Configuration for CAST AIP Console appCreation Task
+**4.5 Configuration for CAST AIP Console appCreation Task**
 
-4.2 Configuration for CAST AIP Console Automation Task
+**4.6 Configuration for CAST AIP Console Automation Task**
 
+**4.7 Configuration for CAST AIP Quality Gate Task**
 
-4.3 Configuration for CAST AIP Quality Gate Task
-
-4.4 Configuration for CAST AIP Bug Automation Task
+**4.8 Configuration for CAST AIP Bug Automation Task**
 
 
 
