@@ -36,15 +36,18 @@ This extension is compatible with the following DBMS servers (hosting the triple
 
  
 <a name="Configuration"></a>
-## Download, Installation and Pre-Requisites/configuration instructions
+## Download, Pre-Requisites, Installation and configuration instructions
+1. Extension Download                                                                                                                             
 Follow the instructions available at
 https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension.
-## Pre-Requisites
-* Required Azure devops server/cloud
-* Minimum .Net Framework version 4.0 to be installed in the server
+
+2. Pre-Requisites
+* A build/release pipeline should be available on either Azure devops server/cloud
+* Minimum .Net Framework version 4.0 should be installed on the server where Azure pipeline is available
 * Recommended initial on-boarding using AIP Console only
 * At least, one snapshot should have been run on the application for the task to run successfully
-* The application’s Engineering Dashboard should be deployed either as a standalone application in a tomcat server or, as an integrated dashboard on the AIP Console
+* The application’s Engineering Dashboard should be deployed either as a standalone application on a tomcat server or, as an integrated dashboard on the AIP Console
+* The initial Action Plan should be created on the Engineering dashboard 
 * Create the custom column "CastID" (Data Type : Number)in the Azure Devops Project
 * Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project
  for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custom fields in Azure
@@ -52,14 +55,24 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and i
 * refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
 * Create the logs folder (If not available) in the Root Folder where Bug Tracker Tool is installed.
 
-## Post Installation steps:
-Enter the Values for following input boxes
-* AZURE REST API URL
-* Azure Organisation Name           
-* Azure Project Name
-* Personal Access Token (Value generated in the 3rd step of Pre-Requisites)
+3. Installation of the Azure Tasks
 
-## Configuration
+The .VSIX file from the downloaded extension should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud
+
+Once installed, the tasks need to be added to a Build/Release pipeline. The below four tasks will appear. Add the 
+a. CAST AIP Console Automation Task
+b. CAST AIP Quality Gate Task
+c. CAST Bug Automation Tool
+
+## Adding Task to Azure pipeline
+
+* ![task1](https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG)
+* Task configuration order
+  ![Task2](https://user-images.githubusercontent.com/29142794/91033748-85b8a000-e621-11ea-931f-684294c70ac2.JPG)
+
+  ![task](https://user-images.githubusercontent.com/29142794/91036056-43dd2900-e624-11ea-8ca2-341e02848ae5.JPG)
+
+4. Configuration
 * Azure Pipeline variables need to be set as per the image file.
 
  ![Api](https://user-images.githubusercontent.com/29142794/91040873-9b7f9280-e62c-11ea-9f2e-ea928e788e9f.JPG)
@@ -73,12 +86,7 @@ Enter the Values for following input boxes
 ![ApiGenerate]( https://user-images.githubusercontent.com/29142794/91041280-5e67d000-e62d-11ea-97fb-6f408fbf0e37.JPG)
 
 
-## Adding Task to Azure pipeline
-* ![task1](https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG)
-* Task configuration order
-  ![Task2](https://user-images.githubusercontent.com/29142794/91033748-85b8a000-e621-11ea-931f-684294c70ac2.JPG)
 
-  ![task](https://user-images.githubusercontent.com/29142794/91036056-43dd2900-e624-11ea-8ca2-341e02848ae5.JPG)
 
 ## Setting the Gating Criteria
 1. Health Measure 
@@ -122,7 +130,12 @@ This extension requires a following steps -
 ![img1](https://user-images.githubusercontent.com/29142794/91036601-42603080-e625-11ea-8a4d-ee766169adad.JPG)
 
 
-
+## Post Installation steps:
+Enter the Values for following input boxes
+* AZURE REST API URL
+* Azure Organisation Name           
+* Azure Project Name
+* Personal Access Token (Value generated in the 3rd step of Pre-Requisites)
 
 <a name="KnownIssues"></a>
 ## Known issues
