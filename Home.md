@@ -4,6 +4,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 
 # Table of content
 - [Introduction](#introduction)
+- [Azure Tasks Overview](#overview)
 - [AIP Console compatibility](#Console)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
@@ -16,7 +17,19 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 ## **Introduction**
 
 Today, customers who use the Azure DevOps services do not have any way to integrate CAST AIP in their CI/CD. This is CAST’s attempt at providing them a solution to integrate AIP in their devops cycle.  
-                                                                                                                                                      The Azure tasks for CAST work with AIP Console API's, REST API's and Azure REST API's
+                                                                                                                                                      
+The Azure tasks for CAST work with AIP Console API's, REST API's and Azure REST API's. 
+
+
+<a name="overview"></a>
+## Azure Tasks Overview
+![img1](https://user-images.githubusercontent.com/29142794/91036601-42603080-e625-11ea-8a4d-ee766169adad.JPG)
+
+![I2](https://user-images.githubusercontent.com/29142794/91036616-49873e80-e625-11ea-9069-90cf29f86f6b.JPG)
+
+![I3](https://user-images.githubusercontent.com/29142794/91036624-4ee48900-e625-11ea-976f-d0641b89e5f4.JPG)
+
+![I4](https://user-images.githubusercontent.com/29142794/91036638-53a93d00-e625-11ea-9bf0-b241b90b6445.JPG)
 
 <a name="Console"></a>
 ## Compatibility with CAST Components
@@ -68,12 +81,11 @@ Once installed, the tasks need to be added to a Build/Release pipeline. Four tas
 
 Add the tasks in the order as specified below
 * CAST AIP Console Automation Task
-* CAST Bug Automation Tool
 * CAST AIP Quality Gate Task
+* CAST Bug Automation Tool
  
   ![Task2](https://user-images.githubusercontent.com/29142794/91033748-85b8a000-e621-11ea-931f-684294c70ac2.JPG)
-
-  ![task](https://user-images.githubusercontent.com/29142794/91036056-43dd2900-e624-11ea-8ca2-341e02848ae5.JPG)
+  
 
 **Important Note :** There is an additional task available to trigger application onBoarding through Azure pipelines
 * CAST AIPConsole appcreation
@@ -94,8 +106,32 @@ However,  Cast recommendeds that the first onboarding should be done manually on
 ## APIKey Generation
 ![ApiGenerate]( https://user-images.githubusercontent.com/29142794/91041280-5e67d000-e62d-11ea-97fb-6f408fbf0e37.JPG)
 
+4.1 Configuration for CAST AIP Console Automation Task
 
 
+4.2 Configuration for CAST AIP Quality Gate Task
+
+
+
+4.3 Configuration for CAST AIP Bug Automation Task
+
+
+
+<a name="Operation"></a>
+## Operation instructions
+This extension requires a following steps -
+* Need to unzip the nupkg file.
+* Uplaod the vsix file as per the below url on both cloud an azure devops server Microsoft url azure
+* Unzip the castenv folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
+
+* Pipeline and task level variable should also be set as per configuration section. 
+
+
+<a name="TaskInfo"></a>
+### Azure Task Level Information
+
+
+Quality Gate Task
 
 ## Setting the Gating Criteria
 1. Health Measure 
@@ -113,30 +149,6 @@ Home page -> Risk Model -> Total Quality Index -> All Rules and click the downlo
   * Open the downloaded excel and identify the Metric Id against the Metric Name/ Quality Rule to be set in the gating criteria. Get all the metric id’s needed.   
   ![Metricid](https://user-images.githubusercontent.com/29142794/91033893-bdbfe300-e621-11ea-8e47-c39c7bc8c6c5.JPG)
 
-<a name="Operation"></a>
-## Operation instructions
-This extension requires a following steps -
-* Need to unzip the nupkg file.
-* Uplaod the vsix file as per the below url on both cloud an azure devops server Microsoft url azure
-* Unzip the castenv folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
-
-* Pipeline and task level variable should also be set as per configuration section. 
-
-
-<a name="TaskInfo"></a>
-### Azure task information
-![img1](https://user-images.githubusercontent.com/29142794/91036601-42603080-e625-11ea-8a4d-ee766169adad.JPG)
-
-![I2](https://user-images.githubusercontent.com/29142794/91036616-49873e80-e625-11ea-9069-90cf29f86f6b.JPG)
-
-![I3](https://user-images.githubusercontent.com/29142794/91036624-4ee48900-e625-11ea-976f-d0641b89e5f4.JPG)
-
-![I4](https://user-images.githubusercontent.com/29142794/91036638-53a93d00-e625-11ea-9bf0-b241b90b6445.JPG)
-
-
-
-### Task Steps
-![img1](https://user-images.githubusercontent.com/29142794/91036601-42603080-e625-11ea-8a4d-ee766169adad.JPG)
 
 
 ## Post Installation steps:
