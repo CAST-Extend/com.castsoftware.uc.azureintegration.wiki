@@ -37,11 +37,11 @@ This extension is compatible with the following DBMS servers (hosting the triple
  
 <a name="Configuration"></a>
 ## Download, Pre-Requisites, Installation and configuration instructions
-1. Extension Download                                                                                                                             
+**1. Extension Download**                                                                                                                           
 Follow the instructions available at
 https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension.
 
-2. Pre-Requisites
+**2. Pre-Requisites**
 * A build/release pipeline should be available on either Azure devops server/cloud
 * Minimum .Net Framework version 4.0 should be installed on the server where Azure pipeline is available
 * Recommended initial on-boarding using AIP Console only
@@ -55,16 +55,13 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and i
 * refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
 * Create the logs folder (If not available) in the Root Folder where Bug Tracker Tool is installed.
 
-3. Installation of the Azure Tasks
+**3. Installation of the Azure Tasks**
 
 The .VSIX file from the downloaded extension should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud
 
-Once installed, the tasks need to be added to a Build/Release pipeline. The below four tasks will appear. Add the 
-a. CAST AIP Console Automation Task
-b. CAST AIP Quality Gate Task
-c. CAST Bug Automation Tool
+Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear.                                                       Add the below three tasks in the order as specified below                                                                                                                                                        * CAST AIP Console Automation Task                                                                                                                      * CAST AIP Quality Gate Task                                                                                                                           * CAST Bug Automation Tool
 
-## Adding Task to Azure pipeline
+## Adding the Tasks to Azure pipeline
 
 * ![task1](https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG)
 * Task configuration order
@@ -72,8 +69,9 @@ c. CAST Bug Automation Tool
 
   ![task](https://user-images.githubusercontent.com/29142794/91036056-43dd2900-e624-11ea-8ca2-341e02848ae5.JPG)
 
-4. Configuration
-* Azure Pipeline variables need to be set as per the image file.
+**4. Configuration**
+
+* Azure Pipeline variables need to be created and set as per the below
 
  ![Api](https://user-images.githubusercontent.com/29142794/91040873-9b7f9280-e62c-11ea-9f2e-ea928e788e9f.JPG)
 
