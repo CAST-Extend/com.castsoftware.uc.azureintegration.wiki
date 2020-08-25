@@ -38,8 +38,9 @@ This extension is compatible with the following DBMS servers (hosting the triple
 <a name="Configuration"></a>
 ## Download, Pre-Requisites, Installation and configuration instructions
 **1. Extension Download**                                                                                                                           
-Follow the instructions available at
-https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension.
+
+  Follow the instructions available at
+  https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension.
 
 **2. Pre-Requisites**
 * A build/release pipeline should be available on either Azure devops server/cloud
@@ -59,20 +60,25 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and i
 
 The .VSIX file from the downloaded extension should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud.
 
-Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear when you search using "Cast".                                                       
-
-Add the below three tasks in the order as specified below 
-* CAST AIP Console Automation Task
-* CAST Bug Automation Tool
-* CAST AIP Quality Gate Task 
+Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear when you search using "Cast".                                                      
 
 ## Adding the Tasks to Azure pipeline
 
-* ![task1](https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG)
-* Task configuration order
+![task1](https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG)
+
+Add the tasks in the order as specified below
+* CAST AIP Console Automation Task
+* CAST Bug Automation Tool
+* CAST AIP Quality Gate Task
+ 
   ![Task2](https://user-images.githubusercontent.com/29142794/91033748-85b8a000-e621-11ea-931f-684294c70ac2.JPG)
 
   ![task](https://user-images.githubusercontent.com/29142794/91036056-43dd2900-e624-11ea-8ca2-341e02848ae5.JPG)
+
+**Important Note :** There is an additional task available to trigger application onBoarding through Azure pipelines
+* CAST AIPConsole appcreation
+ 
+However,  Cast recommendeds that the first onboarding should be done manually on AIP Console to get good congigurations
 
 **4. Configuration**
 
