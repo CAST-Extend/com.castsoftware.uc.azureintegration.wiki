@@ -99,7 +99,7 @@ Add the tasks into the Azure pipeline in the **same **order as specified below
 **4.2 Personal Access Token Generation**
 
 * Create the Personal Access token with full permissions at the organisation level, Copy the token and use it while setting the Personal Access Token for the Bug Tracking task.
-* refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
+* refer link to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
 
 **4.3 Custom Columns Creation in Azure Projects**
 
