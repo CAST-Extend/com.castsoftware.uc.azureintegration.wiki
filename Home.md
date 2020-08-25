@@ -17,8 +17,14 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 ## **Introduction**
 
 Today, customers who use the Azure DevOps services do not have any way to integrate CAST AIP in their CI/CD. This is CAST’s attempt at providing them a solution to integrate AIP in their devops cycle.  
+
+The Azure Integration extension comes with four Azure Build/Release tasks
+* CAST AIP Console appCreation Task
+* A combined task to perform CAST AIP Console Automation and Results Validation 
+* CAST AIP Quality Gate Task
+* CAST Bug Automation Tool
                                                                                                                                                       
-The Azure tasks for CAST work with AIP Console API's, REST API's and Azure REST API's. 
+These Azure tasks for CAST work with AIP Console API's, REST API's and Azure REST API's. 
 
 
 <a name="overview"></a>
@@ -62,11 +68,8 @@ This extension is compatible with the following DBMS servers (hosting the triple
 * At least, one snapshot should have been run on the application for the task to run successfully
 * The application’s Engineering Dashboard should be deployed either as a standalone application on a tomcat server or, as an integrated dashboard on the AIP Console
 * The initial Action Plan should be created on the Engineering dashboard 
-* Create the custom column "CastID" (Data Type : Number)in the Azure Devops Project
-* Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project
- for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custom fields in Azure
-* Create the Personal Access token with full permissions at the organisation level, Copy the token and use it while setting the Personal Access Token for the Bug Tracking task.
-* refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
+
+
 * Create the logs folder (If not available) in the Root Folder where Bug Tracker Tool is installed.
 
 **3. Installation of the Azure Tasks**
@@ -79,33 +82,37 @@ Once installed, the tasks need to be added to a Build/Release pipeline. Four tas
 
 ![task1](https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG)
 
-Add the tasks in the order as specified below
+Add the tasks into the Azure pipeline in the **same **order as specified below
+* CAST AIP Console appCreation Task 
 * CAST AIP Console Automation Task
 * CAST AIP Quality Gate Task
 * CAST Bug Automation Tool
  
-  ![Task2](https://user-images.githubusercontent.com/29142794/91033748-85b8a000-e621-11ea-931f-684294c70ac2.JPG)
-  
-
-**Important Note :** There is an additional task available to trigger application onBoarding through Azure pipelines
-* CAST AIPConsole appcreation
- 
-However,  Cast recommendeds that the first onboarding should be done manually on AIP Console to get good congigurations
+**Important Note :** Though there is an additional appCreation task available to trigger application onBoarding through Azure pipelines, Cast recommends that the first onboarding should be done manually on AIP Console to get good congigurations
 
 **4. Configuration**
 
-* Azure Pipeline variables need to be created and set as per the below
+**4.1 API Key Generation**
 
- ![Api](https://user-images.githubusercontent.com/29142794/91040873-9b7f9280-e62c-11ea-9f2e-ea928e788e9f.JPG)
-
-
- ![Config1](https://user-images.githubusercontent.com/29142794/91032910-3e7ddf80-e620-11ea-8610-882349a32365.JPG)
-
- ![Config2](https://user-images.githubusercontent.com/29142794/91033152-8bfa4c80-e620-11ea-9c89-c7644f077370.JPG)
-
-## APIKey Generation
 ![ApiGenerate]( https://user-images.githubusercontent.com/29142794/91041280-5e67d000-e62d-11ea-97fb-6f408fbf0e37.JPG)
 
+**4.2 Personal Access Token Generation**
+
+* Create the Personal Access token with full permissions at the organisation level, Copy the token and use it while setting the Personal Access Token for the Bug Tracking task.
+* refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
+
+**4.3 Custom Columns Creation in Azure Projects**
+
+* Create the custom column "CastID" (Data Type : Number)in the Azure Devops Project
+* Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project
+ for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custom fields in Azure
+
+**4.4 Pipeline Variable Setup**
+
+* After adding the tasks, all the below pipeline variables need to be created under the 'Variables' tab of the Azure pipelines
+
+![Config2](https://user-images.githubusercontent.com/29142794/91033152-8bfa4c80-e620-11ea-9c89-c7644f077370.JPG)
+ 
 4.1 Configuration for CAST AIP Console Automation Task
 
 
