@@ -8,9 +8,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)  
-   - [Analysis processing](#TaskInfo)
-   - [Checks to be performed upon analysis](#Checks)
-- [What results can you expect?](#expect) 
+   - [Task](#TaskInfo)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
@@ -38,23 +36,16 @@ This extension is compatible with the following DBMS servers (hosting the triple
 Follow the instructions available at
 https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension.
 ## Pre-Requisites
-* Required Azure devops server and cloud
-* Minimum of AIP core version 8.3.22
-* Minimum of AIP Console  version 1.17
-* Latest Version of .Net Framework to be installed in the server
-* Required at-least one re-scan
+* Required Azure devops server/cloud
+* Minimum .Net Framework version 4.0 to be installed in the server
+* Recommended initial on-boarding using AIP Console only
 * At least, one snapshot should have been run on the application for the task to run successfully
 * The application’s Engineering Dashboard should be deployed either as a standalone application in a tomcat server or, as an integrated dashboard on the AIP Console
-
-## Create Custom Columns in Azure:
 * Create the custom column "CastID" (Data Type : Number)in the Azure Devops Project
-* Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custome fields in Azure
-
-## Create Personal Access token in Azure: 
+* Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project
+ for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custom fields in Azure
 * Create the Personal Access token with full permissions at the organisation level, Copy the token and use it while setting the Personal Access Token for the Bug Tracking task.
-* refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page    
-
-## Create Folder in Server :
+* refer ling to create personal access token : https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops&tabs=preview-page
 * Create the logs folder (If not available) in the Root Folder where Bug Tracker Tool is installed.
 
 ## Post Installation steps:
@@ -78,7 +69,7 @@ Enter the Values for following input boxes
 ![ApiGenerate]( https://user-images.githubusercontent.com/29142794/91041280-5e67d000-e62d-11ea-97fb-6f408fbf0e37.JPG)
 
 
-## Task Level configuration
+## Adding Task to Azure pipeline
 * ![task1](https://user-images.githubusercontent.com/29142794/91033242-afbd9280-e620-11ea-91f6-a3a57ff14ef2.JPG)
 * Task configuration order
   ![Task2](https://user-images.githubusercontent.com/29142794/91033748-85b8a000-e621-11ea-931f-684294c70ac2.JPG)
@@ -125,14 +116,6 @@ This extension requires a following steps -
 
 ### Task Steps
 ![img1](https://user-images.githubusercontent.com/29142794/91036601-42603080-e625-11ea-8a4d-ee766169adad.JPG)
-
-<a name="Checks"></a>
-###  Checks to be performed upon analysis
-The output will be shown in AIP Console -> Details Page under reports section or "Execute" tab of CMS in "Reports and Logs" section with a link to open the report directly along with the path information.
-
-<a name="expect"></a>
-## What results can you expect?
-
 
 
 
