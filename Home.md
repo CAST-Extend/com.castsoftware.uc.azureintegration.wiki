@@ -131,11 +131,20 @@ Add the tasks into the Azure pipeline in the **same **order as specified below
 
 **4.8.1 Quality Gate Task Input Variables to be set**
 
+The task accepts two types of criteria inputs.
+
+* Health Measure Scores
+
+* Quality Metric Id's
+
+Atleast one criteria needs to be set
+
 **4.8.2 Setting the Gating Criteria**
 
 **4.8.2.1. Health Measure**
    * One or more health measure scores of TQI/Robustness/Efficiency/Security/Changeability/Transferability, can be set as a gating criteria. 
-   * To set a Health Measure as a criteria, enter a score between 1.00 and 4.00. If this value is set, the task will check if application's score on the latest snapshot is greater than this set value. If not, the task will fail the application for the set criteria.
+   * To set a Health Measure as a criteria, enter a score between 1.00 and 4.00. If this value is set, the task will check if application's score on 
+     the latest snapshot is greater than this set value. If not, the task will fail the application for the set criteria.
 
 **4.8.2.2 Quality Metrics**
    * One or more Quality Metric Id’s can be set as a gating criteria.
@@ -155,17 +164,15 @@ Home page -> Risk Model -> Total Quality Index -> All Rules and click the downlo
 <a name="Operation"></a>
 ## Operation instructions
 
+AIP Console appCreation Task
 
-<a name="TaskInfo"></a>
-### Azure Task Level Information
-
+AIP Console AUtomation Task
 
 Quality Gate Task
+This task can be enabled or disabled in the azure pipeline at any point in time.
 
 
-
-
-
+Bug Automation Task
 ## Post Installation steps:
 Enter the Values for following input boxes
 * AZURE REST API URL
