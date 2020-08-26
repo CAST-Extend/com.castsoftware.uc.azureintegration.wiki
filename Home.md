@@ -74,7 +74,15 @@ This extension is compatible with the following DBMS servers (hosting the triple
 
 **3. Installation of the Azure Tasks**
 
-The .VSIX file from the downloaded extension should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud.
+Once the extension is downloaded from ExtenNG, there will be a nupkg file. Unzip this file and there will be -
+
+* A **.VSIX** file 
+The .VSIX file should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud.
+Refer link on how to install an extension on Azure Devops
+
+* A **castenv** folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
+
+Place the castenv folder on the azure devops server and the path should be set as pipeline variable 
 
 Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear when you search using "Cast".                                                      
 
@@ -121,31 +129,15 @@ Add the tasks into the Azure pipeline in the **same **order as specified below
 
 **4.8 Configuration for CAST AIP Quality Gate Task**
 
-**4.9 Configuration for CAST AIP Bug Automation Task**
+**4.8.1 Quality Gate Task Input Variables to be set**
 
+**4.8.2 Setting the Gating Criteria**
 
-
-<a name="Operation"></a>
-## Operation instructions
-This extension requires a following steps -
-* Need to unzip the nupkg file.
-* Uplaod the vsix file as per the below url on both cloud an azure devops server Microsoft url azure
-* Unzip the castenv folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
-
-* Pipeline and task level variable should also be set as per configuration section. 
-
-
-<a name="TaskInfo"></a>
-### Azure Task Level Information
-
-
-Quality Gate Task
-
-## Setting the Gating Criteria
-1. Health Measure 
+**4.8.2.1. Health Measure**
    * One or more health measure scores of TQI/Robustness/Efficiency/Security/Changeability/Transferability, can be set as a gating criteria. 
    * To set a Health Measure as a criteria, enter a score between 1.00 and 4.00. If this value is set, the task will check if application's score on the latest snapshot is greater than this set value. If not, the task will fail the application for the set criteria.
-2. Quality Metrics
+
+**4.8.2.2 Quality Metrics**
    * One or more Quality Metric Id’s can be set as a gating criteria.
    * To set quality metric id’s as a gating criteria, list all the metric id's against which you want to use as a gate in the metricId1, metricId2, metricId3 format. Ex.7126,7130,7156. 
 The task will check if there are any violations for any of these metric id's on the latest snapshot and, fail the gate if even one metric id has number of violations > 0.
@@ -156,6 +148,21 @@ Home page -> Risk Model -> Total Quality Index -> All Rules and click the downlo
 
   * Open the downloaded excel and identify the Metric Id against the Metric Name/ Quality Rule to be set in the gating criteria. Get all the metric id’s needed.   
   ![Metricid](https://user-images.githubusercontent.com/29142794/91033893-bdbfe300-e621-11ea-8e47-c39c7bc8c6c5.JPG)
+**4.9 Configuration for CAST AIP Bug Automation Task**
+
+
+
+<a name="Operation"></a>
+## Operation instructions
+
+
+<a name="TaskInfo"></a>
+### Azure Task Level Information
+
+
+Quality Gate Task
+
+
 
 
 
