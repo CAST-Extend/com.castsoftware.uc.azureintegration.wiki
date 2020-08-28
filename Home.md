@@ -114,8 +114,9 @@ Add the tasks into the Azure pipeline in the **same **order as specified below
 **4.4 Custom Columns Creation in Azure Projects**
 
 * Create the custom column "CastID" (Data Type : Number)in the Azure Devops Project
-* Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project
- for the above two steps refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  how to create custom fields in Azure
+* Create the custom column "IsCASTAzurePosted" (Data Type : Boolean) in the Azure Devops Project.
+
+For more details on how to create custom fields in Azure refer : https://devblogs.microsoft.com/devops/adding-a-custom-field-to-a-work-item/  
 
 **4.5 Pipeline Variable Setup**
 
