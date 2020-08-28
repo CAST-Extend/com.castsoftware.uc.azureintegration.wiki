@@ -130,6 +130,8 @@ For more details on how to create custom fields in Azure refer : https://devblog
 
 **4.8 Configuration for CAST AIP Quality Gate Task**
 
+![image](https://user-images.githubusercontent.com/29142794/91534025-7c377c80-e92e-11ea-9f17-6f5efecc3d79.png)
+
 **4.8.1 Quality Gate Task Input Variables to be set**
 
 The task accepts two types of criteria inputs.
