@@ -160,8 +160,13 @@ Home page -> Risk Model -> Total Quality Index -> All Rules and click the downlo
 
   * Open the downloaded excel and identify the Metric Id against the Metric Name/ Quality Rule to be set in the gating criteria. Get all the metric id’s needed.   
   ![Metricid](https://user-images.githubusercontent.com/29142794/91033893-bdbfe300-e621-11ea-8e47-c39c7bc8c6c5.JPG)
-**4.9 Configuration for CAST AIP Bug Automation Task**
 
+**4.9 Configuration for CAST AIP Bug Automation Task**
+Enter the Values for following input boxes
+* AZURE REST API URL
+* Azure Organisation Name           
+* Azure Project Name
+* Personal Access Token (Value generated in the 3rd step of Pre-Requisites)
 
 
 <a name="Operation"></a>
@@ -169,19 +174,13 @@ Home page -> Risk Model -> Total Quality Index -> All Rules and click the downlo
 
 AIP Console appCreation Task
 
-AIP Console AUtomation Task
+AIP Console Automation Task
 
 Quality Gate Task
+
 This task can be enabled or disabled in the azure pipeline at any point in time.
 
-
 Bug Automation Task
-## Post Installation steps:
-Enter the Values for following input boxes
-* AZURE REST API URL
-* Azure Organisation Name           
-* Azure Project Name
-* Personal Access Token (Value generated in the 3rd step of Pre-Requisites)
 
 <a name="KnownIssues"></a>
 ## Known issues
