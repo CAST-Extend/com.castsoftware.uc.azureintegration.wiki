@@ -168,6 +168,8 @@ Enter the Values for following input boxes
 * Azure Project Name
 * Personal Access Token (Value generated in the 3rd step of Pre-Requisites)
 
+![Configure bug tool](https://user-images.githubusercontent.com/29142794/91810896-89c95c80-ebe3-11ea-98a8-df0bd1c53b69.JPG)
+
 
 <a name="Operation"></a>
 ## Operation instructions
