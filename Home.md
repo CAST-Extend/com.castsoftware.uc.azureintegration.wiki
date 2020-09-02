@@ -92,6 +92,7 @@ Once installed, the tasks need to be added to a Build/Release pipeline. Four tas
 
 Add the tasks into the Azure pipeline in the **same **order as specified below
 * CAST AIP Console appCreation Task 
+
 * CAST AIP Console Automation Task
 * CAST AIP Quality Gate Task
 * CAST Bug Automation Tool
@@ -125,7 +126,7 @@ For more details on how to create custom fields in Azure refer : https://devblog
 ![Config2](https://user-images.githubusercontent.com/29142794/91033152-8bfa4c80-e620-11ea-9c89-c7644f077370.JPG)
  
 **4.6 Configuration for CAST AIP Console appCreation Task**
-
+![image](https://user-images.githubusercontent.com/29142794/91990060-e4cb9280-ed4e-11ea-8e68-9f1599defdd7.PNG)
 **4.7 Configuration for CAST AIP Console Automation Task**
 
 **4.8 Configuration for CAST AIP Quality Gate Task**
