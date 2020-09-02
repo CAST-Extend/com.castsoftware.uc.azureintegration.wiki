@@ -128,7 +128,7 @@ For more details on how to create custom fields in Azure refer : https://devblog
 **4.6 Configuration for CAST AIP Console appCreation Task**
 ![image](https://user-images.githubusercontent.com/29142794/91990060-e4cb9280-ed4e-11ea-8e68-9f1599defdd7.PNG)
 **4.7 Configuration for CAST AIP Console Automation Task**
-
+![Rescan task](https://user-images.githubusercontent.com/29142794/91992351-aa172980-ed51-11ea-8a2f-4641c93fc720.png)
 **4.8 Configuration for CAST AIP Quality Gate Task**
 
 ![image](https://user-images.githubusercontent.com/29142794/91534025-7c377c80-e92e-11ea-9f17-6f5efecc3d79.png)
