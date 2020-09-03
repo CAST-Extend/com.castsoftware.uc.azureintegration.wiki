@@ -135,8 +135,10 @@ For more details on how to create custom fields in Azure refer : https://devblog
 ********************App Name (Required ) : The name of the application to create on AIP console.
 ********************Server URL (Optional) : AIP Console URL , default : localhost:8081
 ********************App Name (Required ) : specify the name of an AIP Node on which the application should be create. default : Automatically selected by AIP Console.
+
 **4.7 Configuration for CAST AIP Console Automation Task**
 ![Rescan task](https://user-images.githubusercontent.com/29142794/91992351-aa172980-ed51-11ea-8a2f-4641c93fc720.png)
+
 **4.8 Configuration for CAST AIP Quality Gate Task**
 
 ![image](https://user-images.githubusercontent.com/29142794/91534025-7c377c80-e92e-11ea-9f17-6f5efecc3d79.png)
