@@ -127,8 +127,8 @@ For more details on how to create custom fields in Azure refer : https://devblog
  
 **4.6 Configuration for CAST AIP Console appCreation Task**
 ![image](https://user-images.githubusercontent.com/29142794/91990060-e4cb9280-ed4e-11ea-8e68-9f1599defdd7.PNG)
-**4.6.1 
-*********AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required a following configurations.
+>>  4.6.1 
+> >>  AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required a following configurations.
 ***********Configurations :
 ********************App Name (Required ) : The name of the application to create on AIP console.
 ********************Server URL (Optional) : AIP Console URL , default : localhost:8081
