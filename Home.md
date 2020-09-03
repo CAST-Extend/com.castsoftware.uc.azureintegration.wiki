@@ -129,16 +129,27 @@ For more details on how to create custom fields in Azure refer : https://devblog
 ![image](https://user-images.githubusercontent.com/29142794/91990060-e4cb9280-ed4e-11ea-8e68-9f1599defdd7.PNG)
 
 ** 4.6.1
- 
-> >>  AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required a following configurations.
-***********Configurations :
-********************App Name (Required ) : The name of the application to create on AIP console.
-********************Server URL (Optional) : AIP Console URL , default : localhost:8081
-********************App Name (Required ) : specify the name of an AIP Node on which the application should be create. default : Automatically selected by AIP Console.
+          AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required a following configurations.
+     Configurations :
+               App Name (Required ) : The name of the application to create on AIP console.
+              Server URL (Optional) : AIP Console URL , default : localhost:8081
+              Node Name (Required ) : specify the name of an AIP Node on which the application should be create. default : Automatically selected by AIP Console.
 
 **4.7 Configuration for CAST AIP Console Automation Task**
 ![Rescan task](https://user-images.githubusercontent.com/29142794/91992351-aa172980-ed51-11ea-8a2f-4641c93fc720.png)
-
+** 4.7.1 CAST AIP Console Automation Task can be used for automating the complete application re-scan process.This task can be included in CI-CD pipelines also ,which eliminates the manual process . 
+Following are configurations are required .
+          Application Name(Required)                     : Name of applications ,which has to be re-scan
+          Version Name(Optional)                         : The name of the version to create. default: vYYMMDD.hhmmss, based on current date and time
+          File/folder Path(Required)                     : The path to the source code archive (in ZIP or TAR.GZ format) to upload.
+          Add Version (Default)                          : By default add version is selected ,it can be un-selected based based on the requirement.
+          Only Deliver the source code(Optional)         : This option should be selected for only source code delivery required.
+          Analysing the last delivered version(Optional) : This option should be selected for only analyzing the last delivered version of source code.
+          Validating Analysis Result(Default)            : By default this option is selected ,with this option re-scanned result will be validated.
+          Enable Security Dataflow(Optional)             : This option is used for enabling the application data security flow.
+          Ignore analysis failures(Optional)             : By enabling this option ,any re-scan failures can be ignored.
+          AIP Console Server URL(Optional)               : AIP Console URL , default : localhost:8081     
+          Node Name (Required ) : specify the name of an AIP Node on which the application should be create. default : Automatically selected by AIP Console.
 **4.8 Configuration for CAST AIP Quality Gate Task**
 
 ![image](https://user-images.githubusercontent.com/29142794/91534025-7c377c80-e92e-11ea-9f17-6f5efecc3d79.png)
