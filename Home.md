@@ -150,6 +150,7 @@ Following are configurations are required .
           Ignore analysis failures(Optional)             : By enabling this option ,any re-scan failures can be ignored.
           AIP Console Server URL(Optional)               : AIP Console URL , default : localhost:8081     
           Node Name (Required ) : specify the name of an AIP Node on which the application should be create. default : Automatically selected by AIP Console.
+
 **4.8 Configuration for CAST AIP Quality Gate Task**
 
 ![image](https://user-images.githubusercontent.com/29142794/91534025-7c377c80-e92e-11ea-9f17-6f5efecc3d79.png)
