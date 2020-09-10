@@ -223,6 +223,6 @@ Bug Automation Task
 
 <a name="RN"></a>
 ##  Release Notes
-#### Version 1.0.0
+#### Version 1.0.2
 - Initial publication
 
