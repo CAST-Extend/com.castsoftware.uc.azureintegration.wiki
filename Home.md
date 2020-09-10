@@ -67,6 +67,7 @@ This extension is compatible with the following DBMS servers (hosting the triple
 * At least, one snapshot should have been run on the application for the task to run successfully
 * The application’s Engineering Dashboard should be deployed either as a standalone application on a tomcat server or, as an integrated dashboard on the AIP Console
 * The initial Action Plan should be created on the Engineering dashboard 
+* Download com.castsoftware.aip.console.tools (minimum version 1.17.0-funcrel)  from  https://extendng.castsoftware.com.
 
 
 * Create the logs folder (If not available) in the Root Folder where Bug Tracker Tool is installed.
@@ -79,8 +80,8 @@ Once the extension is downloaded from ExtenNG, there will be a nupkg file. Unzip
 The .VSIX file should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud.
 Refer link on how to install an extension on Azure Devops
 
-* A **castenv** folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
-
+* B **castenv** folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
+* C  Place the downloaded com.castsoftware.aip.console.tools inside the **clijar** which is available inside **castenv** folder.
 Place the castenv folder on the azure devops server and the path should be set as pipeline variable 
 
 Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear when you search using "Cast".                                                      
@@ -127,17 +128,23 @@ For more details on how to create custom fields in Azure refer : https://devblog
 **4.6 Configuration for CAST AIP Console appCreation Task**
 ![image](https://user-images.githubusercontent.com/29142794/91990060-e4cb9280-ed4e-11ea-8e68-9f1599defdd7.PNG)
 
-** 4.6.1
-          AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required a following configurations.
+
+**4.6.1** 
+
+AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required a following configurations.
+
+          
      Configurations :
-               App Name (Required ) : The name of the application to create on AIP console.
+              App Name (Required ) : The name of the application to create on AIP console.
               Server URL (Optional) : AIP Console URL , default : localhost:8081
               Node Name (Required ) : specify the name of an AIP Node on which the application should be create. default : Automatically selected by AIP Console.
 
 **4.7 Configuration for CAST AIP Console Automation Task**
 ![Rescan task](https://user-images.githubusercontent.com/29142794/91992351-aa172980-ed51-11ea-8a2f-4641c93fc720.png)
-** 4.7.1 CAST AIP Console Automation Task can be used for automating the complete application re-scan process.This task can be included in CI-CD pipelines also ,which eliminates the manual process . 
-Following are configurations are required .
+**4.7.1**
+
+CAST AIP Console Automation Task can be used for automating the complete application re-scan process.This task can be included in CI-CD pipelines also ,which eliminates the manual process.Following are configurations are required.
+
           Application Name(Required)                     : Name of applications ,which has to be re-scan
           Version Name(Optional)                         : The name of the version to create. default: vYYMMDD.hhmmss, based on current date and time
           File/folder Path(Required)                     : The path to the source code archive (in ZIP or TAR.GZ format) to upload.
