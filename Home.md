@@ -76,13 +76,13 @@ This extension is compatible with the following DBMS servers (hosting the triple
 
 Once the extension is downloaded from ExtenNG, there will be a nupkg file. Unzip this file and there will be -
 
-* A **.VSIX** file 
+*  **.VSIX** file 
 The .VSIX file should be installed either on the Azure Devops Collection for Azure Devops Server or in the organization of Azure Devops cloud.
 Refer link on how to install an extension on Azure Devops
 
-* B **castenv** folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
-* C  Place the downloaded com.castsoftware.aip.console.tools inside the **clijar** which is available inside **castenv** folder.
-Place the castenv folder on the azure devops server and the path should be set as pipeline variable 
+* **castenv** folder from nupkg file and place it on azure devops server and path should be set as pipeline variable
+*  Place the downloaded com.castsoftware.aip.console.tools inside the **clijar** which is available inside **castenv** folder.
+*  Place the castenv folder on the azure devops server and the path should be set as pipeline variable 
 
 Once installed, the tasks need to be added to a Build/Release pipeline. Four tasks will appear when you search using "Cast".                                                      
 
