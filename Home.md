@@ -131,7 +131,7 @@ For more details on how to create custom fields in Azure refer : https://devblog
 
 **4.6.1** 
 
-AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required a following configurations.
+AIP Console App can be created with Using CAST AIP Console APP creation task, CAST AIP Console APP creation task required configurations as below.
 
           
      Configurations :
@@ -169,7 +169,7 @@ The task accepts two types of criteria inputs.
 
 * Quality Metric Id's
 
-Atleast one criteria needs to be set
+At least one criteria needs to be set
 
 **4.8.2 Setting the Gating Criteria**
 
@@ -191,6 +191,7 @@ Home page -> Risk Model -> Total Quality Index -> All Rules and click the downlo
   ![Metricid](https://user-images.githubusercontent.com/29142794/91033893-bdbfe300-e621-11ea-8e47-c39c7bc8c6c5.JPG)
 
 **4.9 Configuration for CAST AIP Bug Automation Task**
+
 Enter the Values for following input boxes
 * AZURE REST API URL
 * Azure Organisation Name           
